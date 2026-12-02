@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bill Chavez – Machine Learning & Software Engineering</title>
+<meta name="description" content="Bill Chavez – MSc Computer Science student in Bern, Switzerland. Machine learning on real-world data, healthcare and sensor systems, software engineering.">
+<style>
+  :root {
+    --bg: #fbfaf7; --fg: #1d1d1f; --muted: #5d5d63; --line: #e4e2dc; --card: #ffffff;
+    --accent: #2f5d8a; --accent-soft: #e8eff6; --chip: #f1efe9;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141416; --fg: #ececee; --muted: #a2a2aa; --line: #2c2c31; --card: #1c1c20;
+            --accent: #8db4dc; --accent-soft: #1f2a36; --chip: #26262b; }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+  nav { position: sticky; top: 0; background: color-mix(in srgb, var(--bg) 92%, transparent);
+        backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); z-index: 10; }
+  nav .wrap { display: flex; gap: 20px; align-items: center; height: 54px; overflow-x: auto; }
+  nav b { margin-right: auto; white-space: nowrap; }
+  nav a { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  header { padding: 64px 0 40px; }
+  .hero { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
+  .hero img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 3px solid var(--card);
+              box-shadow: 0 2px 14px rgba(0,0,0,.12); background: var(--chip); }
+  h1 { font-size: clamp(30px, 5vw, 44px); margin: 0 0 6px; letter-spacing: -.02em; }
+  .tag { font-size: 18px; color: var(--muted); margin: 0 0 14px; max-width: 560px; }
+  .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn { padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--card);
+         font-size: 14px; color: var(--fg); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+  section { padding: 34px 0; border-top: 1px solid var(--line); }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .12em; color: var(--muted); margin: 0 0 18px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .card h3 { font-size: 16px; margin: 0 0 6px; }
+  .card p { margin: 0 0 10px; color: var(--muted); font-size: 14.5px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { background: var(--chip); border-radius: 999px; padding: 2px 10px; font-size: 12.5px; color: var(--muted); }
+  .item { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 12px 0; }
+  .item + .item { border-top: 1px dashed var(--line); }
+  .when { color: var(--muted); font-size: 14px; }
+  .item h3 { font-size: 16px; margin: 0 0 4px; }
+  .item ul { margin: 6px 0 0 18px; padding: 0; color: var(--muted); font-size: 14.5px; }
+  .pub { padding: 10px 14px; border-left: 3px solid var(--accent); background: var(--accent-soft);
+         border-radius: 0 8px 8px 0; margin-bottom: 10px; font-size: 15px; }
+  .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .gallery figure { margin: 0; }
+  .gallery img { width: 100%; aspect-ratio: 4/3; object-fit: cover; border-radius: 10px; background: var(--chip); }
+  .gallery figcaption { font-size: 13px; color: var(--muted); margin-top: 4px; }
+  footer { padding: 30px 0 50px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); }
+  @media (max-width: 620px) { .item { grid-template-columns: 1fr; gap: 2px; } }
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <b>Bill Chavez</b>
+  <a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a>
+  <a href="#experience">Experience</a><a href="#community">Community</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header><div class="wrap hero">
+  <img src="fotos/perfil-montana.jpg" alt="Bill Chavez hiking in the Swiss Alps">
+  <div>
+    <h1>Bill Chavez</h1>
+    <p class="tag">MSc Computer Science student in Bern, Switzerland. I build machine-learning systems end to end, from sensors and data pipelines to deployed models, with a focus on healthcare and real-world data.</p>
+    <div class="btns">
+      <a class="btn primary" href="Bill_Chavez_CV.pdf">Download CV</a>
+      <a class="btn" href="mailto:bill1.bchavez@gmail.com">Email</a>
+      <a class="btn" href="https://github.com/billbch">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/bill-chavez-3b27001b0/">LinkedIn</a>
+    </div>
+  </div>
+</div></header>
+
+<main class="wrap">
+
+<section id="about">
+  <h2>About</h2>
+  <p>I grew up in Lima, Peru, where I studied Computer Science at the Universidad Peruana de Ciencias Aplicadas (top 10% of my program) and spent two years in the university's Research Office building software for physicians, medical devices and research teams. Today I am doing the <b>Swiss Joint Master in Computer Science</b> (Universities of Bern, Neuchâtel and Fribourg), graduating in <b>July 2027</b>.</p>
+  <p>What I enjoy most is seeing a problem end to end: the sensor, the data, the model, and the person who uses the result. I learn best in multidisciplinary teams, and I care about technology that reaches people who usually don't have access to it.</p>
+  <div class="chips">
+    <span class="chip">Python · PyTorch · Keras · scikit-learn</span><span class="chip">Computer vision · RL</span>
+    <span class="chip">ROS2 · PX4 · Docker · Kubernetes</span><span class="chip">React · TypeScript · Flutter · .NET · Django</span>
+    <span class="chip">ESP32 · Bluetooth LE</span><span class="chip">Spanish (native) · English · German (A2)</span>
+  </div>
+</section>
+
+<section id="research">
+  <h2>Research & publications</h2>
+  <div class="pub"><b>Artificial neural network model to predict student performance using nonpersonal information.</b><br>
+    Chavez H, <b>Chavez-Arias B</b>, Contreras-Rosas S, Alvarez-Rodríguez JM, Raymundo C. <i>Frontiers in Education</i>, 2023.
+    ANN trained on the Open University dataset (32,000 students) using only non-personal features; 93.8% accuracy.
+    · <a href="https://doi.org/10.3389/feduc.2023.1106679">DOI</a></div>
+  <div class="pub"><b>DeepBrokenHighways: Road damage recognition system using convolutional neural networks.</b><br>
+    Peralta-Ireijo S, <b>Chavez-Arias B</b>, Ugarte W. <i>Proceedings of ICEIS</i>, 2024.
+    BSc thesis: CNN/YOLO models for road damage detection integrated into an application.
+    · <a href="https://github.com/billbch/Modelos-Yovlo-entrenados">models</a></div>
+  <p class="tag" style="font-size:15px">Interests: reliable ML on real-world data, medical imaging and health time series, AI for software engineering.</p>
+</section>
+
+<section id="projects">
+  <h2>Selected projects</h2>
+  <div class="grid">
+    <div class="card"><h3>Agentic multi-UAV coordination</h3>
+      <p>Three simulated UAVs in a corridor mission: centralized vs. decentralized ROS2 controllers, compared on mission time and formation error.</p>
+      <div class="chips"><span class="chip">ROS2</span><span class="chip">PX4</span><span class="chip">Gazebo</span><span class="chip">Docker</span></div>
+      <p style="margin-top:10px"><a href="https://github.com/billbch/uav-project-devops">Repository →</a></p></div>
+    <div class="card"><h3>Knowledge distillation under domain shift</h3>
+      <p>Does distillation make a ResNet-18 student more robust to corrupted CIFAR-100 images than a baseline? Teacher ResNet-34, systematic evaluation.</p>
+      <div class="chips"><span class="chip">PyTorch</span><span class="chip">Deep learning</span></div>
+      <p style="margin-top:10px"><a href="https://github.com/billbch/deep_learning_project">Repository →</a></p></div>
+    <div class="card"><h3>RL for dynamic electricity pricing</h3>
+      <p>Reinforcement-learning agents set hourly prices in a stochastic grid simulator, maximizing revenue while avoiding overloads.</p>
+      <div class="chips"><span class="chip">Reinforcement learning</span><span class="chip">Python</span></div>
+      <p style="margin-top:10px"><a href="https://github.com/billbch/rl-proejct">Repository →</a></p></div>
+    <div class="card"><h3>Real-time drone perception</h3>
+      <p>YOLOv8 object detection on a simulated X500 drone camera, integrated as a ROS2 node with latency logging and GPU containers.</p>
+      <div class="chips"><span class="chip">YOLOv8</span><span class="chip">ROS2</span><span class="chip">Docker</span></div>
+      <p style="margin-top:10px"><a href="https://github.com/billbch/lecture8-percepetion">Repository →</a></p></div>
+    <div class="card"><h3>Real-time sensor platform (UPC)</h3>
+      <p>ESP32 firmware streaming measurements over Bluetooth Low Energy to a live React dashboard with Firebase storage.</p>
+      <div class="chips"><span class="chip">ESP32</span><span class="chip">BLE</span><span class="chip">React</span><span class="chip">Firebase</span></div></div>
+    <div class="card"><h3>Clinical apps for medical devices (UPC)</h3>
+      <p>Flutter app for physicians to inspect per-patient measurements, and a Django system to manage a triage device.</p>
+      <div class="chips"><span class="chip">Flutter</span><span class="chip">Django</span><span class="chip">Healthcare</span></div></div>
+    <div class="card"><h3>Container orchestration & path planning</h3>
+      <p>Docker/Kubernetes deployment of a task-manager app, and waypoint missions for PX4 via MAVROS.</p>
+      <div class="chips"><span class="chip">Kubernetes</span><span class="chip">MAVROS</span></div>
+      <p style="margin-top:10px"><a href="https://github.com/billbch/lecture5-dockerk8s-demo">Docker/K8s →</a> · <a href="https://github.com/billbch/lecture9-pathplaning">Path planning →</a></p></div>
+    <div class="card"><h3>Jóvenes Service</h3>
+      <p>Web tool to plan community youth events: timeline planner, tasks, teams and a mobile "today" mode, built for volunteers.</p>
+      <div class="chips"><span class="chip">TypeScript</span><span class="chip">Web app</span></div>
+      <p style="margin-top:10px"><a href="https://github.com/billbch/jovenes-service">Repository →</a></p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience & education</h2>
+  <div class="item"><div class="when">2025 – 2027</div><div><h3>MSc Computer Science, Universities of Bern, Neuchâtel & Fribourg</h3>
+    <ul><li>Machine Learning & Data Mining, Deep Learning, Reinforcement Learning, Recommender Systems, DevOps for Cyber-Physical Systems, Generative AI Systems</li></ul></div></div>
+  <div class="item"><div class="when">2024 – 2025</div><div><h3>Data Analyst & Python Developer, UPC, Lima</h3>
+    <ul><li>Python pipelines to extract and cross-validate data from scientific publications</li><li>Real-time ESP32/BLE sensor platform with a React web interface</li></ul></div></div>
+  <div class="item"><div class="when">2023</div><div><h3>Assistant Researcher, UPC Research Office</h3>
+    <ul><li>Flutter and Django applications for medical devices used by physicians</li><li>Websites of the UPC Research Office and the ICALTER international conference</li></ul></div></div>
+  <div class="item"><div class="when">2022</div><div><h3>R&D Intern, Witschi Electronic AG, Switzerland</h3>
+    <ul><li>Full-stack application (React, .NET) integrating an external watch-measurement API</li></ul></div></div>
+  <div class="item"><div class="when">2017 – 2023</div><div><h3>BSc Computer Science, Universidad Peruana de Ciencias Aplicadas</h3>
+    <ul><li>GPA 16.96/20, top 10%. Image Processing 20/20, Machine Learning 19/20, Bioinformatics 19/20</li></ul></div></div>
+</section>
+
+<section id="community">
+  <h2>Community & volunteering</h2>
+  <div class="grid">
+    <div class="card"><h3>Gamaliel Cultural Association</h3>
+      <p>Executive committee member (2022–2025). Initiatives in education and values for children and families with limited resources.</p></div>
+    <div class="card"><h3>IEEE UPC Student Branch</h3>
+      <p>Editor and event moderator (2021), helping organize technical events with engineers and the IEEE community.</p></div>
+    <div class="card"><h3>Student coach, UPC</h3>
+      <p>Mentored first-year students in their transition to university life (2021).</p></div>
+  </div>
+  <!-- GALERÍA: agrega fotos en web/fotos/ y descomenta/duplica los <figure> -->
+  <div class="gallery" style="margin-top:16px">
+    <figure><img src="fotos/montana.jpg" alt="Bill hiking in the Swiss Alps"><figcaption>Life in Switzerland: hiking in the Alps</figcaption></figure>
+    <!-- <figure><img src="fotos/research-office.jpg" alt="..."><figcaption>UPC Research Office, 2023</figcaption></figure> -->
+    <!-- <figure><img src="fotos/gamaliel.jpg" alt="..."><figcaption>Gamaliel – activity with children</figcaption></figure> -->
+    <!-- <figure><img src="fotos/ieee.jpg" alt="..."><figcaption>IEEE event</figcaption></figure> -->
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>I'm looking for <b>PhD positions</b> and <b>ML / software engineering roles</b> starting in <b>August 2027</b> (part-time collaborations possible before that). Based in Bern, Switzerland.</p>
+  <div class="btns">
+    <a class="btn primary" href="mailto:bill1.bchavez@gmail.com">bill1.bchavez@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/bill-chavez-3b27001b0/">LinkedIn</a>
+    <a class="btn" href="https://github.com/billbch">GitHub</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">© 2026 Bill Chavez · Bern, Switzerland</div></footer>
+</body>
+</html>
